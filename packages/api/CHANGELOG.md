@@ -1,5 +1,19 @@
 # @hyperdx/api
 
+## 2.9.1
+
+### Patch Changes
+
+- 96f0539: feat: Add silence alerts feature
+- e0c23d4: feat: flush chunk data as it arrives if in order
+- 50ba92a: feat: Add custom filters to the services dashboard"
+- b58c52e: fix: Fix bugs in the Services dashboard
+- 0d3da6f: fix: case sensitivity issue with email invites
+- 6d4fc31: feat: add teamsetting for paralellizing queries when possible
+- Updated dependencies [50ba92a]
+- Updated dependencies [b58c52e]
+  - @hyperdx/common-utils@0.9.1
+
 ## 2.9.0
 
 ### Minor Changes

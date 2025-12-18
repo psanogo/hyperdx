@@ -1,5 +1,12 @@
 # @hyperdx/common-utils
 
+## 0.9.1
+
+### Patch Changes
+
+- 50ba92a: feat: Add custom filters to the services dashboard"
+- b58c52e: fix: Fix bugs in the Services dashboard
+
 ## 0.9.0
 
 ### Minor Changes

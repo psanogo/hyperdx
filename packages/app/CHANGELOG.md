@@ -1,5 +1,33 @@
 # @hyperdx/app
 
+## 2.9.1
+
+### Patch Changes
+
+- 215b9bf: Add prop to disable drilldown if not supported
+- 6d4fc31: feat: parallelize DBSearchPage's histogram query
+- 8241ffe: Make line wrapping in search page persistent
+- 96f0539: feat: Add silence alerts feature
+- e0c23d4: feat: flush chunk data as it arrives if in order
+- 4ba37e5: Swap out bootstrap icons for tabler icons across app
+- 80117eb: Minor UI Improvements in Search Filters UI
+- b564a36: fix: Ensure adequate SQL/Schema Preview modal height
+- 50ba92a: feat: Add custom filters to the services dashboard"
+- dc84601: fix: show alert indicator for bar charts too
+- b99052a: fix: cityHash64 in sessions cast to string due to number precision issues in the browser
+- b58c52e: fix: Fix bugs in the Services dashboard
+- 19b710f: fix: Update Request Error Rate config to use MVs
+- 84d60a6: fix: Fix double value for isRootSpan facet
+- 61cb942: Performance Improvement to only run sample query when the table is visible
+- ae4c876: fix: error loading row data by multiple search panel in dashboard
+- 776e392: fix: Fix queries/minute calculation in Services Dashboard
+- 6d4fc31: feat: add teamsetting for paralellizing queries when possible
+- 69d9a41: feat: Filter on isRootSpan column if present
+- 780279f: feat: Save tile to dashboard from chart explorer
+- Updated dependencies [50ba92a]
+- Updated dependencies [b58c52e]
+  - @hyperdx/common-utils@0.9.1
+
 ## 2.9.0
 
 ### Minor Changes
